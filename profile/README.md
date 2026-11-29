@@ -15,6 +15,7 @@ Each project below is a repository of its own, with its own README, tests and re
 | [shop-mode](https://github.com/DogeJS-Dev/shop-mode) | A point-of-sale screen for taking Dogecoin payments in person. | [dogejs.com/shop/](https://dogejs.com/shop/) |
 | [payment-links](https://github.com/DogeJS-Dev/payment-links) | Payment links, pay pages, tip pages and tip jars. The request lives in the link. | [dogejs.com/link/](https://dogejs.com/link/) |
 | [watch](https://github.com/DogeJS-Dev/watch) | A watch-only portfolio page: balances, history and activity for pasted addresses. | [dogejs.com/watch/](https://dogejs.com/watch/) |
+| [doge-on-x](https://github.com/DogeJS-Dev/doge-on-x) | Tip links, signed address proofs, price cards, a header kit and a fair giveaway draw for X. No API. | [dogejs.com/x/](https://dogejs.com/x/) |
 
 ### Developer tools
 
