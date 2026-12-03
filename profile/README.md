@@ -42,6 +42,7 @@ Each project below is a repository of its own, with its own README, tests and re
 
 | Repository | What it is | Live demo |
 | --- | --- | --- |
+| [verified](https://github.com/DogeJS-Dev/verified) | The public list of verified addresses behind the green badge. Add yours with a pull request. |  |
 | [website](https://github.com/DogeJS-Dev/website) | The source of dogejs.com: static files, a preview server and the upload script. | [dogejs.com](https://dogejs.com/) |
 | [.github](https://github.com/DogeJS-Dev/.github) | The organization profile and the default community files. |  |
 
