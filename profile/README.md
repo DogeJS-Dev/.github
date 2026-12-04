@@ -18,6 +18,7 @@ Each project below is a repository of its own, with its own README, tests and re
 | [donate](https://github.com/DogeJS-Dev/donate) | A donation page maker: goal bar from the real total, poster, embed and a stream overlay. | [dogejs.com/donate/](https://dogejs.com/donate/) |
 | [vault](https://github.com/DogeJS-Dev/vault) | A paper cold-storage maker that runs offline and keeps nothing. | [dogejs.com/vault/](https://dogejs.com/vault/) |
 | [doge-on-x](https://github.com/DogeJS-Dev/doge-on-x) | Tip links, signed address proofs, price cards, a header kit and a fair giveaway draw for X. No API. | [dogejs.com/x/](https://dogejs.com/x/) |
+| [dogelaunch](https://github.com/DogeJS-Dev/dogelaunch) | Launch a fun coin in one click and swap it for DOGE on DogeOS. One static page and two small contracts. | [dogejs.com/os/](https://dogejs.com/os/) |
 
 ### Developer tools
 
